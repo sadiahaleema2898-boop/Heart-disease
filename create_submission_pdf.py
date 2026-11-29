@@ -4,7 +4,7 @@ from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas
 
 
-OUTPUT = "Final_Heart_Health_Dashboard_Work_Document.pdf"
+OUTPUT = "Assignment_2_Work_Document.pdf"
 STUDENT_NAME = "Halima Sadia"
 ROLL_NUMBER = "47915"
 
@@ -60,7 +60,7 @@ pdf = canvas.Canvas(OUTPUT, pagesize=A4)
 width, height = A4
 pdf.setTitle("Heart Health Dashboard")
 pdf.setAuthor(STUDENT_NAME)
-pdf.setSubject("Heart Health Dashboard")
+pdf.setSubject("Programming for AI Assignment 2")
 
 pdf.setFillColor(colors.HexColor("#12343b"))
 pdf.rect(0, 0, width, height, fill=1, stroke=0)
@@ -69,9 +69,9 @@ pdf.setFont("Helvetica-Bold", 22)
 pdf.drawCentredString(width / 2, height - 150, "Federal Urdu University of Arts,")
 pdf.drawCentredString(width / 2, height - 180, "Science and Technology")
 pdf.setFont("Helvetica-Bold", 26)
-pdf.drawCentredString(width / 2, height - 270, "Heart Disease")
+pdf.drawCentredString(width / 2, height - 270, "Programming for AI")
 pdf.setFont("Helvetica-Bold", 20)
-pdf.drawCentredString(width / 2, height - 305, "Heart Health Dashboard")
+pdf.drawCentredString(width / 2, height - 305, "Assignment 2")
 pdf.setFont("Helvetica", 14)
 pdf.drawCentredString(width / 2, height - 365, "Heart Disease Risk Prediction Dashboard")
 pdf.setFont("Helvetica", 11)

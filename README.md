@@ -2,8 +2,13 @@
 
 Federal Urdu University of Arts, Science and Technology
 
-Heart Health Dashboard is a Streamlit application for heart-disease risk
-prediction using the public Cleveland Heart Disease dataset.
+Course: Programming for AI  
+Instructor: Ms. Izza Yaqoob  
+Assignment 2
+
+Heart Health Dashboard is the implementation of Assignment 2 for the
+Programming for AI course. The project proposes heart-disease risk prediction
+using the public Cleveland Heart Disease dataset.
 
 ## Features
 
